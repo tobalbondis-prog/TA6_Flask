@@ -1,2 +1,2 @@
 Enlace al repositorio de GitHub:
-https://github.com/TU_USUARIO/TA6_Flask
+https://github.com/tobalbondis-prog/TA6_Flask
