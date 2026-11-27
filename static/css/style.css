@@ -1,0 +1,129 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #f0f0f0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222;
+}
+
+.contenedor {
+    max-width: 420px;
+    margin: 40px auto;
+    padding: 0 16px;
+}
+
+/* ---------- Menú principal ---------- */
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.boton {
+    display: inline-block;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 18px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.boton:hover {
+    background-color: #0062cc;
+}
+
+.boton-menu {
+    width: 185px;
+    padding: 18px 0;
+    border-radius: 10px;
+    text-align: center;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 22px;
+    text-decoration: underline;
+}
+
+/* ---------- Formularios ---------- */
+.tarjeta {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    padding: 20px 22px;
+}
+
+.tarjeta h1 {
+    font-size: 24px;
+    margin-top: 10px;
+}
+
+.tarjeta label {
+    display: block;
+    font-weight: bold;
+    margin: 14px 0 6px;
+}
+
+.tarjeta input {
+    width: 100%;
+    padding: 8px;
+    font-size: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.tarjeta .boton {
+    margin-top: 16px;
+}
+
+.centrada {
+    text-align: center;
+    font-family: "Times New Roman", Times, serif;
+}
+
+.centrada label {
+    font-weight: normal;
+    font-size: 17px;
+}
+
+.centrada input {
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+.centrada .boton {
+    font-size: 17px;
+}
+
+/* ---------- Resultados ---------- */
+.resultado {
+    font-size: 16px;
+    margin: 12px 0 0;
+}
+
+.aprobado {
+    color: #1e7e34;
+    font-weight: bold;
+}
+
+.reprobado {
+    color: #c82333;
+    font-weight: bold;
+}
+
+.error {
+    color: #c82333;
+    margin-top: 14px;
+}
+
+.volver {
+    display: inline-block;
+    margin-top: 18px;
+    color: #007bff;
+    font-size: 14px;
+}
